@@ -81,3 +81,4 @@ keyed on author + post text.
   `python debug_scrape.py` — it dumps the live DOM and network to `out/debug/`
   so the card-detection logic in `DOM_EXTRACT_JS` / `parse_card` can be adjusted.
 ```
+"# Linkedin-Scraper" 
